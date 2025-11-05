@@ -1,0 +1,24 @@
+.main-nav {
+  background-color: white;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  margin-right: 1.5rem;
+  padding: 0.5rem 0;
+  transition: color 0.2s ease-in-out;
+}
+
+.main-nav a:hover {
+  color: #007bff;
+}
+
+.main-nav a.active {
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+}
